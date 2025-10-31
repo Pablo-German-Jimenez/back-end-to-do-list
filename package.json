@@ -9,9 +9,13 @@
   "keywords": [
     "modules",
     "todolist",
-    "backend"
+    "backend",
+    "controllers",
+    "routes",
+    "mongoDB",
+    "middlewares"
   ],
   "author": "Jimenez Pablo German",
   "license": "MIT",
-  "type":"module"
+  "type": "module"
 }

@@ -1,0 +1,17 @@
+{
+  "name": "backend-to-do-list",
+  "version": "1.0.0",
+  "description": "backend to do list",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "modules",
+    "todolist",
+    "backend"
+  ],
+  "author": "Jimenez Pablo German",
+  "license": "MIT",
+  "type":"module"
+}

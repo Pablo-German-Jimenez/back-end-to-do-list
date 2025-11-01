@@ -20,11 +20,12 @@ export default class Server{
         this.app.use(morgan('dev'));
         const __dirname = dirname(fileURLToPath(import.meta.url));
         console.log(__dirname);
-        this.app.use(express.static(__dirname + '/public'));
+        console.log(__dirname + '/public');
+        this.app.use(express.static(__dirname + 'asdasdsa'));
     }
-
+   
     listen(){
-        this.app.listen(this.port,()=>{console.info("Server running on port"+ this.port)})
+        this.app.listen(this.port,()=>console.info(`Server running on port ${this.port}`))
     }
-
+ 
 }
